@@ -1,0 +1,29 @@
+
+# User Interface
+streamlit
+
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# LLM - Groq
+langchain-groq
+
+# Embeddings
+langchain-huggingface
+sentence-transformers
+
+# Vector Database
+chromadb
+langchain-chroma
+
+# Environment Variables
+python-dotenv
+
+# Email Processing
+beautifulsoup4
+
+# Data Processing
+pandas
